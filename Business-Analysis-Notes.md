@@ -1,6 +1,14 @@
 # _Business Requirements Specification (BRS)_
-A brief description of the scope of the project, what is for, what it does, and the overall requirements of the project.
+A brief description of the project's scope, what it is for, what it does, and the project's overall requirements.
 
 # _Reading Notes_
+## SWEBOKwiki
+[Notes](https://docs.google.com/document/d/1uAZPwPdLRvbJ0wna4Ny-5r0fBor78iQAf7eVlkjhttQ)
+## 29148-2018
+[Notes](https://docs.google.com/document/d/1X4grS-CkwIfi9RN3y2KqEPfeSxWv0yZkHIMLOeCttXk)
+## An Introduction to Business Analysis
+
+## Software Requirements
 
 # _My Business Analysis_
+To prepare myself for creating the BRS, I read the articles in the assignment and used the textbook to help further teach me what I needed to focus on. The notes I took also provided great help in furthering my understatement of the BRS.
