@@ -12,3 +12,4 @@ A brief description of the project's scope, what it is for, what it does, and th
 [Software Requirements Textbook Notes](https://docs.google.com/document/d/1FN2IZF2OiahtmXT3YCPUCajqKnXR5N06GsRgHiqiSko) 
 # _My Business Analysis_
 To prepare myself for creating the BRS, I read the articles in the assignment and used the textbook to help further teach me what I needed to focus on. The notes I took also provided great help in furthering my understatement of the BRS.
+- [My Business Analysis for CollectionCraft Website](https://github.com/CEN-3073/website_project/blob/main/BusinessAnalysis.md)
