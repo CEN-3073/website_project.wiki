@@ -20,3 +20,5 @@ Business Rules - Statements that define and constrain aspects of the business.
 Operational Environment - When the requirements are made, they will have taken into account the environment in which the software is being made. 
 
 Organization Environment - Most of the time, the product being made is a way to help an already existing business process, so the new software should not affect the overall design of the process. 
+## Link to User Characteristics Page
+[User Characteristics Page](https://github.com/CEN-3073/website_project/wiki/User-Characteristics)
